@@ -3,9 +3,11 @@ patricia:
   role: Director of Robot Studio
   title: Ph.D., Assistant Professor of Robotics
   meta_advisory_board: "[Meta](https://www.meta.com/) Advisory Board on Critical Issues for AI"
-  affiliated: Affiliated Faculty at [MIDAS](https://midas.umich.edu/) and
+  affiliated: >-
+    Affiliated Faculty at [MIDAS](https://midas.umich.edu/) and
     [ESC](https://esc.umich.edu/)
-  academic_guest: Academic Guest at [ETH
+  academic_guest: >-
+    Academic Guest at [ETH
     Zürich](https://einstein-school.ethz.ch/en/teaching/master.html)
   advisor: Research Advisor at [Open Style Lab](https://www.openstylelab.org/)
   email: robopati@umich.edu
@@ -14,10 +16,11 @@ patricia:
   twitter: https://x.com/p_alvesoliveira
   linkedin: https://www.linkedin.com/in/patricia-alves-oliveira
   profile_img: /team/patricia.jpg
-  description: I research how humans connect with robots, and how robots influence
-    human relations. I combine artificial intelligence, psychology, and design
-    to understand how to build robots that people love. I collaborate with
-    experts from Fine Arts, Medicine, and Humanities.
+  description: >-
+    I research how humans connect with robots, and how robots influence human
+    relations. I combine artificial intelligence, psychology, and design to
+    understand how to build robots that people love. I collaborate with experts
+    from Fine Arts, Medicine, and Humanities.
 members:
   - name: Jacqueline Borgstedt
     standing: Post-Doc
@@ -38,16 +41,6 @@ members:
     google_scholar: https://scholar.google.com/citations?hl=en&user=s4Uy3XAAAAAJ
     linkedin: https://www.linkedin.com/in/longjinghsu
     img: /team/Long-Jing_Hsu_Postdoc.png
-  - name: Ryssa Moffat
-    standing: Post-Doc
-    major: Social Brain Sciences Group
-    university: ETH Zürich
-    project: AURA
-    joined: Winter 2026
-    personal_website: https://ryssamoffat.github.io/
-    google_scholar: https://scholar.google.com/citations?hl=en&user=HWXn8uAAAAAJ
-    linkedin: https://www.linkedin.com/in/ryssa-moffat-41036328b/
-    img: /team/ryssa-moffat.jpg
   - name: Atharva S. Kashyap
     standing: Ph.D.
     major: Robotics
