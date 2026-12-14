@@ -163,7 +163,9 @@ active:
   - name: >-
       RESILIENCE: Conversational Robots for Psychological Resilience in
       Cognitive Decline
-    members: Long-Jing Hsu, Josue Torres-Fonseca, Minie Xu, Janice Bays, and Joyce Chai
+    members: >-
+      Long-Jing Hsu, Josue Torres-Fonseca, Yubin Choi, Janice Bays, and Joyce
+      Chai
     data: 2026 - ongoing
     description: >-
       This project aims to develop and evaluate a conversational robot that
@@ -175,6 +177,7 @@ active:
       we seek to understand how social robots can foster resilience despite
       cognitive decline.
     keywords: cognitive decline, resilience, conversational robots
+    poster: /projects/Resilience.png
     links:
       site: []
       doi: []
@@ -185,7 +188,7 @@ active:
   - name: >-
       SCENT: Scent-Enhanced Conversational Robots for Reminiscence and
       Friendship
-    members: Long-Jing Hsu, Minie Xu, Nicole Ellison
+    members: Long-Jing Hsu, Minie Xu, Anna Carter, Nicole Ellison
     data: 2026 - ongoing
     description: >-
       This project investigates how scent-enhanced conversational robots can
