@@ -175,7 +175,12 @@ members:
     major: Department of Computer Science and Engineering
     university: University of Michigan
     project: resilience
+    role: ""
     joined: Winter 2026
+    google_scholar: https://scholar.google.com/citations?user=HhMTGsMAAAAJ&hl=en&oi=ao
+    linkedin: https://www.linkedin.com/in/yubin-choi-458976233/
+    youtube: ""
+    img: /team/yubin.png
 collab:
   - name: Abhishek Narula
     role: Full Stack Engineer
