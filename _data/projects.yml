@@ -281,6 +281,31 @@ active:
       code: []
     awards: []
     honorable_mentions: []
+  - name: "GENAI: How Do Students Use GenAI Tools in the Robot Design Process?"
+    members: Trey Davis, Long-Jing Hsu
+    data: 2026 - ongoing | CRLT MiniGrant
+    description: >-
+      "Can you help make my robot more creative?" When asked this question, LLMs
+      readily suggest futuristic appearances, nature-inspired features, quirky
+      personalities, and interactive behaviors. Yet, are these generated
+      possibilities helpful to the robot design process? We can sit students
+      down in a lab study and observe their uses of popular GenAI tools, but
+      their real usage patterns may differ when they work independently. As a
+      part of the Fall 2026 section of Design for Human-Robot Interaction, we
+      conducted a two-week longitudinal study of how students actually use GenAI
+      tools in the robot design process. Analyzing student design notes,
+      presentations, and final robot designs we uncover what parts of the
+      process students are using GenAI for and how that surfaces in their final
+      design.
+    keywords: GenAI, Design process, AI literacy
+    poster: /projects/Screenshot 2026-12-16 at 1.08.52 PM.png
+    links:
+      site: []
+      doi: []
+      yt: []
+      code: []
+    awards: []
+    honorable_mentions: []
 completed:
   - name: "EMAR: Ecological Momentary Assessment Robot"
     members: Elin Björling, Maya Cakmak
