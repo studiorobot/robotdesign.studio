@@ -54,7 +54,7 @@ content:
         type: file
         path: _data/news.yml
         format: yaml
-        description: 'Newest items show first on the website. New items go at the bottom of this list — that is correct, the site reverses the order. Links: [text](https://url)'
+        description: 'Newest items show first on the website. New items go at the bottom of this list (that is correct, the site reverses the order).'
         fields:
           - name: items
             label: News items
@@ -68,7 +68,11 @@ content:
                 type: string
                 description: e.g. September 12th, 2025
               - name: description
-                type: text
+                type: rich-text
+                description: To add a link, select the words and click the link icon in the small toolbar that appears.
+                options:
+                  switcher: false
+                  media: false
       - name: homepage
         label: Homepage
         type: file
@@ -115,13 +119,29 @@ content:
                 type: string
               - name: meta_advisory_board
                 label: Meta advisory board
-                type: string
+                type: rich-text
+                description: To add a link, select the words and click the link icon in the small toolbar that appears.
+                options:
+                  switcher: false
+                  media: false
               - name: affiliated
-                type: string
+                type: rich-text
+                description: To add a link, select the words and click the link icon in the small toolbar that appears.
+                options:
+                  switcher: false
+                  media: false
               - name: academic_guest
-                type: string
+                type: rich-text
+                description: To add a link, select the words and click the link icon in the small toolbar that appears.
+                options:
+                  switcher: false
+                  media: false
               - name: advisor
-                type: string
+                type: rich-text
+                description: To add a link, select the words and click the link icon in the small toolbar that appears.
+                options:
+                  switcher: false
+                  media: false
               - name: email
                 type: string
               - name: website
@@ -510,7 +530,7 @@ content:
         path: _data/press.yml
         format: yaml
         list: true
-        description: 'Newest first on the website and in this list. Links: [text](https://url) work in the description field.'
+        description: 'Newest first on the website and in this list.'
         fields:
           - name: date
             type: string
@@ -521,8 +541,11 @@ content:
           - name: content
             type: text
           - name: description
-            type: text
-            description: Optional longer text with Markdown links (used instead of a single link)
+            type: rich-text
+            description: Optional longer text with its own links, used instead of the single link below. To add a link, select the words and click the link icon in the small toolbar that appears.
+            options:
+              switcher: false
+              media: false
           - name: image
             type: image
             options:
@@ -560,23 +583,39 @@ content:
         type: file
         path: _data/join.yml
         format: yaml
-        description: 'All texts support Markdown links: [text](https://url)'
+        description: 'To add a link, select the words and click the link icon in the small toolbar that appears.'
         fields:
           - name: intro_text
             label: Intro
-            type: text
+            type: rich-text
+            description: To add a link in any of these boxes, select the words and click the link icon in the small toolbar that appears.
+            options:
+              switcher: false
+              media: false
           - name: phd_students_text
             label: Ph.D. students
-            type: text
+            type: rich-text
+            options:
+              switcher: false
+              media: false
           - name: undergraduate_master_students_text
             label: Undergrad & Masters students
-            type: text
+            type: rich-text
+            options:
+              switcher: false
+              media: false
           - name: visiting_students_text
             label: Visiting students
-            type: text
+            type: rich-text
+            options:
+              switcher: false
+              media: false
           - name: postdocs_text
             label: Postdocs
-            type: text
+            type: rich-text
+            options:
+              switcher: false
+              media: false
       - name: navigation
         label: Navigation
         type: file
@@ -726,14 +765,24 @@ content:
         type: file
         path: _data/robo-reflections/site.yml
         format: yaml
-        description: 'All texts support Markdown links: [text](https://url)'
+        description: 'To add a link, select the words and click the link icon in the small toolbar that appears.'
         fields:
           - name: intro
-            type: text
+            type: rich-text
+            description: To add a link in any of these boxes, select the words and click the link icon in the small toolbar that appears.
+            options:
+              switcher: false
+              media: false
           - name: format
-            type: text
+            type: rich-text
+            options:
+              switcher: false
+              media: false
           - name: contact
-            type: text
+            type: rich-text
+            options:
+              switcher: false
+              media: false
   - name: course-pages
     label: Courses
     type: group
@@ -985,8 +1034,11 @@ content:
                 type: string
                 description: e.g. Course Description
               - name: content
-                type: text
-                description: 'Markdown works here: lists with "- item", links with [text](https://url)'
+                type: rich-text
+                description: To add a link, select the words and click the link icon in the small toolbar that appears. The first menu in that toolbar turns lines into a bulleted list.
+                options:
+                  switcher: false
+                  media: false
               - name: image
                 label: Show an image
                 type: boolean
@@ -1306,8 +1358,11 @@ content:
                 type: string
                 description: e.g. Course Description
               - name: content
-                type: text
-                description: 'Markdown works here: lists with "- item", links with [text](https://url)'
+                type: rich-text
+                description: To add a link, select the words and click the link icon in the small toolbar that appears. The first menu in that toolbar turns lines into a bulleted list.
+                options:
+                  switcher: false
+                  media: false
               - name: image
                 label: Show an image
                 type: boolean
