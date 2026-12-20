@@ -9,10 +9,9 @@ media:
     output: /team
     categories: [image]
   - name: press
-    label: Lab · Press images
+    label: Lab · Press images & PDFs
     input: press
     output: /press
-    categories: [image]
   - name: publications
     label: Lab · Publications (PDFs & thumbnails)
     input: publications
@@ -542,7 +541,7 @@ content:
             type: text
           - name: description
             type: rich-text
-            description: Optional longer text with its own links, used instead of the single link below. To add a link, select the words and click the link icon in the small toolbar that appears.
+            description: Optional longer text with its own links. The website shows it only when the PDF and link below are both empty. To add a link, select the words and click the link icon in the small toolbar that appears.
             options:
               switcher: false
               media: false
@@ -550,8 +549,16 @@ content:
             type: image
             options:
               media: press
+          - name: pdf
+            label: PDF
+            type: file
+            description: Where the item goes when clicked, option 1. Upload a PDF of the article here. Leave empty if the article is on another website.
+            options:
+              media: press
+              extensions: [pdf]
           - name: link
             type: string
+            description: Where the item goes when clicked, option 2. The full address of the article on another website. If both this and a PDF are filled in, the link is used.
             pattern:
               regex: '^(https?://.+)?$'
               message: Must be a full URL starting with https:// (or left empty)

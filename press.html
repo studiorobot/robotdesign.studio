@@ -11,8 +11,8 @@ description: >-
   </div>
 </div>
 {% for press_item in site.data.press %}
-{% if press_item.link %}
-<a href={{ press_item.link }} target="_blank">
+{% assign press_href = press_item.link | default: press_item.pdf %}{% if press_href %}
+<a href="{{ press_href }}" target="_blank">
   <div class="row news-item">
     <div class="column width-12" style="margin-bottom:0px; padding:0px;">
       <div class="column width-2" style="padding-left:10px; padding-right:10px; padding-top:10px; padding-bottom:10px;">
