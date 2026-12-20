@@ -249,7 +249,13 @@ description: >-
 	}
 
 	/* Project posters render grayscale; color returns once the hover video is actually playing */
+	/* Every tile is 16:9 so rows line up; posters/videos of other shapes are cropped to fill */
 	.aproject video {
+		display: block;
+		aspect-ratio: 16 / 9;
+		height: auto;
+		object-fit: cover;
+		object-position: center;
 		-webkit-filter: grayscale(100%);
 		filter: grayscale(100%);
 		-webkit-transition: -webkit-filter 300ms ease-in-out;
